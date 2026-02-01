@@ -1,0 +1,25 @@
+{
+  "name": "@botblocker/core",
+  "version": "0.1.0",
+  "description": "Zero-dependency bot detection logic for Edge runtimes",
+  "keywords": ["bot", "detection", "user-agent", "security"],
+  "author": "Aeon Assistants <nova@aeon.ai>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/SpeedSick/botblocker.git"
+  },
+  "files": [
+    "dist"
+  ],
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "test": "node --test"
+  },
+  "devDependencies": {
+    "typescript": "^5.3.0",
+    "@types/node": "^20.0.0"
+  }
+}
